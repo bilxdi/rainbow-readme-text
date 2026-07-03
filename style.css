@@ -53,6 +53,7 @@ body {
 .rainbow-text-pingpong {
     font-size: 4rem;
     font-weight: bold;
+
     /* Gradasi pendek standar (7 warna cukup) */
     background: linear-gradient(
     90deg, 
@@ -70,4 +71,31 @@ body {
 @keyframes rainbow-cycle-pingpong {
     0% { background-position: 0% center; }
     100% { background-position: 100% center; } /* Cukup geser 100% saja */
+}
+
+.rainbow-text-smooth {
+    font-size: 4rem;
+    font-weight: bold;
+
+    /* Memutar roda warna tepat 360 derajat */
+    background: linear-gradient(
+    90deg, 
+    hsl(0, 100%, 50%),    /* Merah */
+    hsl(60, 100%, 50%),   /* Kuning */
+    hsl(120, 100%, 50%),  /* Hijau */
+    hsl(180, 100%, 50%),  /* Cyan */
+    hsl(240, 100%, 50%),  /* Biru */
+    hsl(300, 100%, 50%),  /* Magenta/Ungu */
+    hsl(360, 100%, 50%)   /* Merah (Kembali sempurna) */
+    );
+    background-size: 200% auto;
+    color: transparent;
+    -webkit-background-clip: text;
+    background-clip: text;
+    animation: rainbow-cycle-smooth 2s linear infinite;
+}
+
+@keyframes rainbow-cycle-smooth {
+  0% { background-position: 0% center; }
+  100% { background-position: 200% center; }
 }
