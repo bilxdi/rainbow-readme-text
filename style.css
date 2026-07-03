@@ -99,3 +99,45 @@ body {
   0% { background-position: 0% center; }
   100% { background-position: 200% center; }
 }
+
+/* Pastikan pembungkusnya menggunakan flex agar huruf sejajar rapi */
+.rainbow-wave {
+  font-size: 4rem;
+  font-weight: bold;
+  display: flex;
+  cursor: default;
+}
+
+/* Styling untuk masing-masing huruf */
+.rainbow-wave span {
+  display: inline-block; /* Wajib inline-block agar bisa melompat (di-transform) */
+  
+  /* Jalankan 2 animasi sekaligus: melompat (1.5s) dan warna (4s) */
+  animation: 
+    wave-bounce 1.5s ease-in-out infinite,
+    rainbow-color 2s linear infinite;
+  
+  /* RAHasia GELOMBANG: Beri jeda (delay) berdasarkan nomor urut dari JS */
+  animation-delay: calc(var(--i) * 0.08s);
+}
+
+/* Animasi 1: Melompat naik turun (Gelombang/Wave) */
+@keyframes wave-bounce {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-15px); /* Melompat ke atas sejauh 25px */
+  }
+}
+
+/* Animasi 2: Perputaran warna pelangi menggunakan HSL */
+@keyframes rainbow-color {
+  0%   { color: hsl(0, 100%, 50%); }    /* Merah */
+  16%  { color: hsl(60, 100%, 50%); }   /* Kuning */
+  33%  { color: hsl(120, 100%, 50%); }  /* Hijau */
+  50%  { color: hsl(180, 100%, 50%); }  /* Cyan */
+  66%  { color: hsl(240, 100%, 50%); }  /* Biru */
+  83%  { color: hsl(300, 100%, 50%); }  /* Magenta */
+  100% { color: hsl(360, 100%, 50%); }  /* Kembali ke Merah */
+}
