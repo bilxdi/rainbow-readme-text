@@ -1,5 +1,7 @@
-/* Styling dasar agar posisi teks di tengah (opsional) */
-body {
+/* ============================
+GENERAL STYLE
+============================ */
+body { /* Styling dasar agar posisi teks di tengah (opsional) */
     display: flex;
     justify-content: center;
     align-items: center;
@@ -9,13 +11,14 @@ body {
     margin: 0;
 }
 
-/* Efek Rainbow Text */
+/* ============================
+RAINBOW STYLE
+============================ */
 .rainbow-text {
     font-size: 4rem;
     font-weight: bold;
 
-    /* 1. Buat gradasi warna pelangi */
-    background: linear-gradient(
+    background: linear-gradient( /* 1. Buat gradasi warna pelangi */
     90deg, 
     #ff0000, 
     #ff7f00, 
@@ -27,21 +30,17 @@ body {
     #ff0000 /* Ulangi warna pertama di akhir agar animasi menyambung mulus */
     );
 
-    /* 2. Perbesar ukuran background agar bisa digeser */
-    background-size: 200% auto;
+    background-size: 200% auto; /* 2. Perbesar ukuran background agar bisa digeser */
 
-    /* 3. Potong background mengikuti bentuk teks */
-    color: transparent;
+    color: transparent; /* 3. Potong background mengikuti bentuk teks */
     -webkit-background-clip: text;
     background-clip: text;
     -webkit-text-fill-color: transparent;
 
-    /* 4. Jalankan animasi pergeseran warna */
-    animation: rainbow-cycle 2s linear infinite;
+    animation: rainbow-cycle 2s linear infinite; /* 4. Jalankan animasi pergeseran warna */
 }
 
-/* Animasi untuk menggeser background dari kiri ke kanan */
-@keyframes rainbow-cycle {
+@keyframes rainbow-cycle { /* Animasi untuk menggeser background dari kiri ke kanan */
     0% {
         background-position: 0% center;
     }
@@ -50,12 +49,13 @@ body {
     }
 }
 
+/* ====================================================== */
+
 .rainbow-text-pingpong {
     font-size: 4rem;
     font-weight: bold;
 
-    /* Gradasi pendek standar (7 warna cukup) */
-    background: linear-gradient(
+    background: linear-gradient( /* Gradasi pendek standar (7 warna cukup) */
     90deg, 
     #ff0000, #ff7f00, #ffff00, #00ff00, #0000ff, #4b0082, #8f00ff
     );
@@ -64,7 +64,6 @@ body {
     -webkit-background-clip: text;
     background-clip: text;
 
-    /* RAHASIANYA DI SINI: Tambahkan kata "alternate" */
     animation: rainbow-cycle-pingpong 4s ease-in-out infinite alternate;
 }
 
@@ -77,8 +76,7 @@ body {
     font-size: 4rem;
     font-weight: bold;
 
-    /* Memutar roda warna tepat 360 derajat */
-    background: linear-gradient(
+    background: linear-gradient( /* Memutar roda warna tepat 360 derajat */
     90deg, 
     hsl(0, 100%, 50%),    /* Merah */
     hsl(60, 100%, 50%),   /* Kuning */
@@ -96,51 +94,63 @@ body {
 }
 
 @keyframes rainbow-cycle-smooth {
-  0% { background-position: 0% center; }
-  100% { background-position: 200% center; }
+    0% { background-position: 0% center; }
+    100% { background-position: 200% center; }
 }
 
-/* Pastikan pembungkusnya menggunakan flex agar huruf sejajar rapi */
-.rainbow-wave {
-  font-size: 8rem;
-  font-weight: bold;
-  display: flex;
-  cursor: default;
+/* ====================================================== */
+
+.rainbow-wave { /* Pastikan pembungkusnya menggunakan flex agar huruf sejajar rapi */
+    font-size: 8rem;
+    font-weight: bold;
+    display: flex;
+    cursor: default;
 }
 
-/* Styling untuk masing-masing huruf */
-.rainbow-wave span {
-  display: inline-block; /* Wajib inline-block agar bisa melompat (di-transform) */
+.rainbow-wave span { /* Styling untuk masing-masing huruf */
+    display: inline-block; /* Wajib inline-block agar bisa melompat (di-transform) */
   
-  /* Jalankan 2 animasi sekaligus: melompat (1.5s) dan warna (4s) */
-  animation: 
-    wave-bounce 1.5s ease-in-out infinite,
-    rainbow-color 2s linear infinite;
+    animation: /* Jalankan 2 animasi sekaligus: melompat (1.5s) dan warna (4s) */
+        wave-bounce 1.5s ease-in-out infinite,
+        rainbow-color 2s linear infinite;
   
-  /* RAHasia GELOMBANG: Beri jeda (delay) berdasarkan nomor urut dari JS */
-  animation-delay: calc(var(--i) * 0.08s);
+    animation-delay: calc(var(--i) * 0.08s); /* Beri jeda (delay) berdasarkan nomor urut dari JS */
 }
 
-/* Animasi 1: Melompat naik turun (Gelombang/Wave) */
-@keyframes wave-bounce {
-  0%, 100% {
-    transform: translateY(0px);
-  }
-  50% {
-    transform: translateY(-20px); /* Melompat ke atas sejauh 25px */
-  }
+@keyframes wave-bounce { /* Animasi 1: Melompat naik turun (Gelombang/Wave) */
+    0%, 100% {
+        transform: translateY(0px);
+    }
+    50% {
+        transform: translateY(-20px); /* Melompat ke atas sejauh 25px */
+    }
 }
 
-/* Animasi 2: Perputaran warna pelangi menggunakan HSL */
-@keyframes rainbow-color {
-  0%   { color: hsl(0, 100%, 50%); }    /* Merah */
-  16%  { color: hsl(60, 100%, 50%); }   /* Kuning */
-  33%  { color: hsl(120, 100%, 50%); }  /* Hijau */
-  50%  { color: hsl(180, 100%, 50%); }  /* Cyan */
-  66%  { color: hsl(240, 100%, 50%); }  /* Biru */
-  83%  { color: hsl(300, 100%, 50%); }  /* Magenta */
-  100% { color: hsl(360, 100%, 50%); }  /* Kembali ke Merah */
+@keyframes rainbow-color { /* Animasi 2: Perputaran warna pelangi menggunakan HSL */
+    0%   { color: hsl(0, 100%, 50%); }    /* Merah */
+    16%  { color: hsl(60, 100%, 50%); }   /* Kuning */
+    33%  { color: hsl(120, 100%, 50%); }  /* Hijau */
+    50%  { color: hsl(180, 100%, 50%); }  /* Cyan */
+    66%  { color: hsl(240, 100%, 50%); }  /* Biru */
+    83%  { color: hsl(300, 100%, 50%); }  /* Magenta */
+    100% { color: hsl(360, 100%, 50%); }  /* Kembali ke Merah */
 }
+/* Opsi jika ingin space/margin diantara teks */
+.small-margin-wave .rainbow-wave span { 
+    margin: 0 5px;
+}
+
+.medium-margin-wave .rainbow-wave span { 
+    margin: 0 10px;
+}
+
+.large-margin-wave .rainbow-wave span { 
+    margin: 0 20px;
+}
+
+/* ============================
+MISC STYLE
+============================ */
 
 .text-stroke {
     -webkit-text-stroke: 8px #ffffff;
