@@ -150,37 +150,38 @@ RAINBOW STYLE
 
 .monoc-stroke-wave .rainbow-wave span { /* Opsi jika ingin stroke cycling warna mono khusus wave */
     paint-order: stroke fill;
+    -webkit-text-stroke-width: 15px;
 
     animation:
         wave-bounce 1.5s ease-in-out infinite,
         rainbow-color 2s linear infinite,
-        monoc-stroke 2.5s linear infinite;
+        monoc-stroke-color 2.5s ease-in-out infinite;
 
     animation-delay: calc(var(--i) * 0.08s);
 }
 
-@keyframes monoc-stroke {
-    0%   { -webkit-text-stroke: 8px hsl(0, 100%, 100%); }
-    16%  { -webkit-text-stroke: 8px hsl(60, 100%, 0%); }
-    33%  { -webkit-text-stroke: 8px hsl(120, 100%, 100%); }
-    50%  { -webkit-text-stroke: 8px hsl(180, 100%, 0%); }
-    66%  { -webkit-text-stroke: 8px hsl(240, 100%, 100%); }
-    83%  { -webkit-text-stroke: 8px hsl(300, 100%, 0%); }
-    100% { -webkit-text-stroke: 8px hsl(360, 100%, 100%); }
+@keyframes monoc-stroke-color {
+    0%   { -webkit-text-stroke-color: hsl(0, 0%, 100%); }
+    16%  { -webkit-text-stroke-color: hsl(0, 0%, 0%); }
+    33%  { -webkit-text-stroke-color: hsl(0, 0%, 100%); }
+    50%  { -webkit-text-stroke-color: hsl(0, 0%, 0%); }
+    66%  { -webkit-text-stroke-color: hsl(0, 0%, 100%); }
+    83%  { -webkit-text-stroke-color: hsl(0, 0%, 0%); }
+    100% { -webkit-text-stroke-color: hsl(0, 0%, 100%); }
 }
 
-.rainb-stroke-wave .rainbow-wave span { /* Jangan bisa ubah arah, warna, stroke-weight, durasi, dll sesuai keinginan */
+.rainb-stroke-wave .rainbow-wave span { /* Jangan lupa bisa ubah arah, warna, stroke-width, durasi, dll sesuai keinginan */
     paint-order: stroke fill;
 
     animation:
         wave-bounce 1.5s ease-in-out infinite,
         rainbow-color 2s linear infinite,
-        rainb-stroke 4s linear infinite;
+        rainb-stroke-color 4s linear infinite;
 
     animation-delay: calc(var(--i) * 0.08s);
 }
 
-@keyframes rainb-stroke {
+@keyframes rainb-stroke-color {
     0%   { -webkit-text-stroke: 8px hsl(180, 100%, 50%); }
     16%  { -webkit-text-stroke: 10px hsl(240, 100%, 50%); }
     33%  { -webkit-text-stroke: 12px hsl(300, 100%, 50%); }
