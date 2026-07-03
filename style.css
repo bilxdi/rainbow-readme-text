@@ -148,7 +148,7 @@ RAINBOW STYLE
     margin: 0 20px;
 }
 
-.monoc-stroke-wave .rainbow-wave span {
+.monoc-stroke-wave .rainbow-wave span { /* Opsi jika ingin stroke cycling warna mono khusus wave */
     paint-order: stroke fill;
 
     animation:
@@ -160,13 +160,34 @@ RAINBOW STYLE
 }
 
 @keyframes monoc-stroke {
-    0%   { -webkit-text-stroke: 8px hsl(0, 100%, 100%); }    /* Merah */
-    16%  { -webkit-text-stroke: 8px hsl(60, 100%, 0%); }   /* Kuning */
-    33%  { -webkit-text-stroke: 8px hsl(120, 100%, 100%); }  /* Hijau */
-    50%  { -webkit-text-stroke: 8px hsl(180, 100%, 0%); }  /* Cyan */
-    66%  { -webkit-text-stroke: 8px hsl(240, 100%, 100%); }  /* Biru */
-    83%  { -webkit-text-stroke: 8px hsl(300, 100%, 0%); }  /* Magenta */
+    0%   { -webkit-text-stroke: 8px hsl(0, 100%, 100%); }
+    16%  { -webkit-text-stroke: 8px hsl(60, 100%, 0%); }
+    33%  { -webkit-text-stroke: 8px hsl(120, 100%, 100%); }
+    50%  { -webkit-text-stroke: 8px hsl(180, 100%, 0%); }
+    66%  { -webkit-text-stroke: 8px hsl(240, 100%, 100%); }
+    83%  { -webkit-text-stroke: 8px hsl(300, 100%, 0%); }
     100% { -webkit-text-stroke: 8px hsl(360, 100%, 100%); }
+}
+
+.rainb-stroke-wave .rainbow-wave span { /* Jangan bisa ubah arah, warna, stroke-weight, durasi, dll sesuai keinginan */
+    paint-order: stroke fill;
+
+    animation:
+        wave-bounce 1.5s ease-in-out infinite,
+        rainbow-color 2s linear infinite,
+        rainb-stroke 4s linear infinite;
+
+    animation-delay: calc(var(--i) * 0.08s);
+}
+
+@keyframes rainb-stroke {
+    0%   { -webkit-text-stroke: 8px hsl(180, 100%, 50%); }
+    16%  { -webkit-text-stroke: 10px hsl(240, 100%, 50%); }
+    33%  { -webkit-text-stroke: 12px hsl(300, 100%, 50%); }
+    50%  { -webkit-text-stroke: 14px hsl(360, 100%, 50%); }
+    66%  { -webkit-text-stroke: 12px hsl(60, 100%, 50%); }
+    83%  { -webkit-text-stroke: 10px hsl(120, 100%, 50%); }
+    100% { -webkit-text-stroke: 8px hsl(180, 100%, 50%); }
 }
 
 /* ========================================================
