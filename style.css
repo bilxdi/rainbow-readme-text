@@ -1,0 +1,51 @@
+/* Styling dasar agar posisi teks di tengah (opsional) */
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: #111; /* Background gelap agar warna pelangi lebih menyala */
+  font-family: 'Arial', sans-serif;
+  margin: 0;
+}
+
+/* Efek Rainbow Text */
+.rainbow-text {
+  font-size: 4rem;
+  font-weight: bold;
+  
+  /* 1. Buat gradasi warna pelangi */
+  background: linear-gradient(
+    90deg, 
+    #ff0000, 
+    #ff7f00, 
+    #ffff00, 
+    #00ff00, 
+    #0000ff, 
+    #4b0082, 
+    #8f00ff, 
+    #ff0000 /* Ulangi warna pertama di akhir agar animasi menyambung mulus */
+  );
+  
+  /* 2. Perbesar ukuran background agar bisa digeser */
+  background-size: 200% auto;
+  
+  /* 3. Potong background mengikuti bentuk teks */
+  color: transparent;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  
+  /* 4. Jalankan animasi pergeseran warna */
+  animation: rainbow-cycle 2s linear infinite;
+}
+
+/* Animasi untuk menggeser background dari kiri ke kanan */
+@keyframes rainbow-cycle {
+  0% {
+    background-position: 0% center;
+  }
+  100% {
+    background-position: 200% center;
+  }
+}
