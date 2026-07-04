@@ -150,14 +150,16 @@ RAINBOW STYLE
 
 .monoc-stroke-wave .rainbow-wave span { /* Opsi jika ingin stroke cycling warna mono khusus wave */
     paint-order: stroke fill;
-    -webkit-text-stroke-width: 15px;
+    -webkit-text-stroke-width: 12px;
 
     animation:
         wave-bounce 1.5s ease-in-out infinite,
         rainbow-color 2s linear infinite,
         monoc-stroke-color 2.5s ease-in-out infinite;
 
-    animation-delay: calc(var(--i) * 0.08s);
+    /* animation-delay: calc(var(--i) * 0.08s); */
+    /* Opsi jika ingin delay beda tiap animasi, ubah delay menjadi negatif untuk ubah arah */
+    animation-delay: calc(var(--i) * 0.08s), calc(var(--i) * 0.08s), calc(var(--i) * -0.08s); 
 }
 
 @keyframes monoc-stroke-color {
