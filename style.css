@@ -147,7 +147,7 @@ RAINBOW STYLE (WAVE)
         monoc-stroke-wave-color 2.5s ease-in-out infinite;
         
     /* animation-delay: calc(var(--i) * 0.08s); */
-    /* Opsi jika ingin delay beda tiap animasi, ubah delay menjadi negatif untuk ubah arah */
+        /* Opsi jika ingin delay beda tiap animasi, ubah delay menjadi negatif untuk ubah arah */
     animation-delay: calc(var(--i) * 0.08s), calc(var(--i) * 0.08s), calc(var(--i) * -0.08s); 
 }
 
@@ -182,15 +182,15 @@ RAINBOW STYLE (WAVE)
     100% { -webkit-text-stroke: 8px hsl(180, 100%, 50%); }
 }
 
-.rainb-spanbg-wave .rainbow-wave span { /* Opsi jika ingin menambah rainbow wave di background span (dengan shape plihan) */
+.rainb-spanbg-wave .rainbow-wave span { /* Opsi jika ingin menambah rainbow pulse/wave di background span (dengan shape plihan) */
     padding: 20px;
-    /* shape diamond */
+        /* shape diamond */
     /* clip-path: polygon(50% 0%, 100% 50%, 50% 100%, 0% 50%); */
-    /* shape hexagon (tegak) */
+        /* shape hexagon (tegak) */
     /* clip-path: polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%); */
-    /* shape octagon */
+        /* shape octagon */
     /* clip-path: polygon(25% 0%, 75% 0%, 100% 25%, 100% 75%, 75% 100%, 25% 100%, 0% 75%, 0% 25%); */
-    /* shape emerald */
+        /* shape emerald */
     clip-path: polygon(15% 0%, 85% 0%, 100% 15%, 100% 85%, 85% 100%, 15% 100%, 0% 85%, 0% 15%);
 
     animation:
@@ -211,15 +211,44 @@ RAINBOW STYLE (WAVE)
     100% { background-color: hsl(360, 100%, 50%); }
 }
 
+.monoc-spanbg-wave .rainbow-wave span { /* Opsi jika ingin menambah monochrome pulse/wave di background span (dengan shape plihan) */
+    padding: 20px;
+        /* shape diamond */
+    /* clip-path: polygon(50% 0%, 100% 50%, 50% 100%, 0% 50%); */
+        /* shape hexagon (tegak) */
+    /* clip-path: polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%); */
+        /* shape octagon */
+    /* clip-path: polygon(25% 0%, 75% 0%, 100% 25%, 100% 75%, 75% 100%, 25% 100%, 0% 75%, 0% 25%); */
+        /* shape emerald */
+    clip-path: polygon(15% 0%, 85% 0%, 100% 15%, 100% 85%, 85% 100%, 15% 100%, 0% 85%, 0% 15%);
+
+    animation:
+        wave-bounce 1.5s ease-in-out infinite,
+        rainbow-color 2s linear infinite,
+        monoc-spanbg-wave-color 3s linear infinite;
+        
+    animation-delay: calc(var(--i) * 0.08s), calc(var(--i) * 0.08s), calc(var(--i) * -0.08s); 
+}
+
+@keyframes monoc-spanbg-wave-color {
+    0%   { background-color: hsl(0, 0%, 100%); }
+    16%  { background-color: hsl(0, 0%, 0%); }
+    33%  { background-color: hsl(0, 0%, 100%); }
+    50%  { background-color: hsl(0, 0%, 0%); }
+    66%  { background-color: hsl(0, 0%, 100%); }
+    83%  { background-color: hsl(0, 0%, 0%); }
+    100% { background-color: hsl(0, 0%, 100%); }
+}
+
 .monocstroke-rainbspanbg-wave .rainbow-wave span { /* Opsi jika ingin menambah rainbow wave di background span (dengan shape plihan) serta stroke bersamaan */
     padding: 15px;
-    /* shape diamond */
+        /* shape diamond */
     /* clip-path: polygon(50% 0%, 100% 50%, 50% 100%, 0% 50%); */
-    /* shape hexagon (tegak) */
+        /* shape hexagon (tegak) */
     /* clip-path: polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%); */
-    /* shape octagon */
+        /* shape octagon */
     /* clip-path: polygon(25% 0%, 75% 0%, 100% 25%, 100% 75%, 75% 100%, 25% 100%, 0% 75%, 0% 25%); */
-    /* shape emerald */
+        /* shape emerald */
     clip-path: polygon(15% 0%, 85% 0%, 100% 15%, 100% 85%, 85% 100%, 15% 100%, 0% 85%, 0% 15%);
 
     paint-order: stroke fill;
@@ -228,7 +257,7 @@ RAINBOW STYLE (WAVE)
     animation:
         wave-bounce 1.5s ease-in-out infinite,
         rainbow-color 2s linear infinite,
-        rainb-spanbg-color 2.5s linear infinite,
+        rainb-spanbg-wave-color 2.5s linear infinite,
         monoc-stroke-wave-color 5s ease-in-out infinite;
         
     animation-delay: calc(var(--i) * 0.08s), calc(var(--i) * 0.08s), calc(var(--i) * -0.08s), calc(var(--i) * 0.0s); 
