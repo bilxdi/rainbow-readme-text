@@ -254,11 +254,11 @@ MISC STYLE
     paint-order: stroke fill;
 }
 
-.monoc-stroke-default {
-    -webkit-text-stroke-width: 1px;
+.monoc-stroke-default { /* Opsi untuk pulsing monochrome stroke default */
+    -webkit-text-stroke-width: 2px;
     paint-order: stroke fill;
+
     animation: 
-        rainbow-cycle-smooth 2s linear infinite, 
         monoc-stroke-default-color 4s ease-in-out infinite;
 }
 
@@ -270,4 +270,22 @@ MISC STYLE
     66%  { -webkit-text-stroke-color: hsl(0, 0%, 100%); }
     83%  { -webkit-text-stroke-color: hsl(0, 0%, 0%); }
     100% { -webkit-text-stroke-color: hsl(0, 0%, 100%); }
+}
+
+.rainb-stroke-default { /* Opsi untuk pulsing rainbow stroke default */
+    -webkit-text-stroke-width: 1px;
+    paint-order: stroke fill;
+    
+    animation:
+        rainb-stroke-default-color 2s ease-in-out infinite;
+}
+
+@keyframes rainb-stroke-default-color {
+    0%   { -webkit-text-stroke-color: hsl(180, 100%, 50%); }
+    16%  { -webkit-text-stroke-color: hsl(240, 100%, 50%); }
+    33%  { -webkit-text-stroke-color: hsl(300, 100%, 50%); }
+    50%  { -webkit-text-stroke-color: hsl(360, 100%, 50%); }
+    66%  { -webkit-text-stroke-color: hsl(60, 100%, 50%); }
+    83%  { -webkit-text-stroke-color: hsl(120, 100%, 50%); }
+    100% { -webkit-text-stroke-color: hsl(180, 100%, 50%); }
 }
