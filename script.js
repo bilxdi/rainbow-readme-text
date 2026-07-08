@@ -1,7 +1,7 @@
 // 1. Ambil elemen teks
-const textElements = document.querySelectorAll('.rainbow-wave');
+const TextElements = document.querySelectorAll('.rainbow-wave, .monochrome-wave');
 
-textElements.forEach(element => {
+TextElements.forEach(element => {
   const text = element.textContent;
   // 2. Kosongkan isi teks aslinya
   element.textContent = '';
