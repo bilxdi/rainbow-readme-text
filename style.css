@@ -142,7 +142,7 @@ RAINBOW STYLE (WAVE)
     -webkit-text-stroke-width: 12px;
     
     animation:
-        wave-bounce 1.5s ease-in-out infinite,
+        wave-bounce 1.3s ease-in-out infinite,
         rainbow-color 2s linear infinite,
         monoc-stroke-wave-color 2.5s ease-in-out infinite;
         
@@ -241,6 +241,49 @@ RAINBOW STYLE (WAVE)
     100% { background-color: hsl(0, 0%, 100%); }
 }
 
+.rainb-spanstroke-wave .rainbow-wave span { /* Opsi jika ingin */
+    padding: 20px;
+        /* shape diamond */
+    /* clip-path: polygon(50% 0%, 100% 50%, 50% 100%, 0% 50%); */
+        /* shape hexagon (tegak) */
+    /* clip-path: polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%); */
+        /* shape octagon */
+    /* clip-path: polygon(25% 0%, 75% 0%, 100% 25%, 100% 75%, 75% 100%, 25% 100%, 0% 75%, 0% 25%); */
+        /* shape emerald */
+    clip-path: polygon(15% 0%, 85% 0%, 100% 15%, 100% 85%, 85% 100%, 15% 100%, 0% 85%, 0% 15%);
+
+    /* border-style: solid;
+    border-width: 8px; */
+
+    animation:
+        wave-bounce 1.5s ease-in-out infinite,
+        rainbow-color 2s linear infinite,
+        rainb-spanstroke-wave-color 3s linear infinite;
+        
+    animation-delay: calc(var(--i) * 0.08s), calc(var(--i) * 0.08s), calc(var(--i) * -0.08s);
+}
+
+
+/* @keyframes rainb-spanstroke-wave-color {
+    0%   { border-color: hsl(0, 100%, 50%); }
+    16%  { border-color: hsl(60, 100%, 50%); }
+    33%  { border-color: hsl(120, 100%, 50%); }
+    50%  { border-color: hsl(180, 100%, 50%); }
+    66%  { border-color: hsl(240, 100%, 50%); }
+    83%  { border-color: hsl(300, 100%, 50%); }
+    100% { border-color: hsl(360, 100%, 50%); }
+} */
+
+@keyframes rainb-spanstroke-wave-color {
+    0%   { filter: drop-shadow(0px 0px 8px hsl(0, 100%, 50%)); }
+    16%  { filter: drop-shadow(0px 0px 8px hsl(60, 100%, 50%)); }
+    33%  { filter: drop-shadow(0px 0px 8px hsl(120, 100%, 50%)); }
+    50%  { filter: drop-shadow(0px 0px 8px hsl(180, 100%, 50%)); }
+    66%  { filter: drop-shadow(0px 0px 8px hsl(240, 100%, 50%)); }
+    83%  { filter: drop-shadow(0px 0px 8px hsl(300, 100%, 50%)); }
+    100% { filter: drop-shadow(0px 0px 8px hsl(360, 100%, 50%)); }
+}
+
 .monocstroke-rainbspanbg-wave .rainbow-wave span { /* Opsi jika ingin menambah rainbow wave di background span (dengan shape plihan) serta stroke bersamaan */
     padding: 15px;
         /* shape diamond */
@@ -265,7 +308,7 @@ RAINBOW STYLE (WAVE)
 }
 
 .rainbstroke-monocspanbg-wave .rainbow-wave span { /* Opsi jika ingin menambah monochrome bg pulse/wave di background span (dengan shape plihan) serta stroke rainb bersamaan */
-    padding: 15px;
+    padding: 12px;
         /* shape diamond */
     /* clip-path: polygon(50% 0%, 100% 50%, 50% 100%, 0% 50%); */
         /* shape hexagon (tegak) */
