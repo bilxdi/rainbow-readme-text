@@ -1,20 +1,22 @@
 // 1. Ambil elemen teks
-const textElement = document.querySelector('.rainbow-wave');
-const text = textElement.textContent;
+const textElements = document.querySelectorAll('.rainbow-wave');
 
-// 2. Kosongkan isi teks aslinya
-textElement.textContent = '';
-
-// 3. Pecah teks menjadi array per huruf, lalu buatkan tag <span> untuk tiap huruf
-text.split('').forEach((char, index) => {
-  const span = document.createElement('span');
+textElements.forEach(element => {
+  const text = element.textContent;
+  // 2. Kosongkan isi teks aslinya
+  element.textContent = '';
   
-  // Jika karakternya spasi, gunakan non-breaking space (&nbsp;) agar spasi tidak hilang
-  span.textContent = char === ' ' ? '\u00A0' : char;
+  // 3. Pecah teks menjadi array per huruf, lalu buatkan tag <span> untuk tiap huruf
+  text.split('').forEach((char, index) => {
+    const span = document.createElement('span');
   
-  // RAHASIANYA: Simpan nomor urut huruf sebagai variabel CSS (--i)
-  span.style.setProperty('--i', index);
+    // Jika karakternya spasi, gunakan non-breaking space (&nbsp;) agar spasi tidak hilang
+    span.textContent = char === ' ' ? '\u00A0' : char;
   
-  // Masukkan kembali span ke dalam <h1>
-  textElement.appendChild(span);
+    // RAHASIANYA: Simpan nomor urut huruf sebagai variabel CSS (--i)
+    span.style.setProperty('--i', index);
+  
+    // Masukkan kembali span ke dalam <h1>
+    element.appendChild(span);
+  });
 });
