@@ -183,35 +183,6 @@ RAINBOW STYLE (WAVE)
     100% { -webkit-text-stroke-color: hsl(180, 100%, 50%); }
 }
 
-.rainb-spanbg-wave .rainbow-wave span { /* Opsi jika ingin menambah rainbow pulse/wave di background span (dengan shape plihan) */
-    padding: 20px;
-        /* shape diamond */
-    /* clip-path: polygon(50% 0%, 100% 50%, 50% 100%, 0% 50%); */
-        /* shape hexagon (tegak) */
-    /* clip-path: polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%); */
-        /* shape octagon */
-    /* clip-path: polygon(25% 0%, 75% 0%, 100% 25%, 100% 75%, 75% 100%, 25% 100%, 0% 75%, 0% 25%); */
-        /* shape emerald */
-    clip-path: polygon(15% 0%, 85% 0%, 100% 15%, 100% 85%, 85% 100%, 15% 100%, 0% 85%, 0% 15%);
-
-    animation:
-        wave-bounce 1.5s ease-in-out infinite,
-        rainbow-color 2s linear infinite,
-        rainb-spanbg-wave-color 3s linear infinite;
-        
-    animation-delay: calc(var(--i) * 0.08s), calc(var(--i) * 0.08s), calc(var(--i) * -0.08s); 
-}
-
-@keyframes rainb-spanbg-wave-color {
-    0%   { background-color: hsl(0, 100%, 50%); }
-    16%  { background-color: hsl(60, 100%, 50%); }
-    33%  { background-color: hsl(120, 100%, 50%); }
-    50%  { background-color: hsl(180, 100%, 50%); }
-    66%  { background-color: hsl(240, 100%, 50%); }
-    83%  { background-color: hsl(300, 100%, 50%); }
-    100% { background-color: hsl(360, 100%, 50%); }
-}
-
 .monoc-spanbg-wave .rainbow-wave span { /* Opsi jika ingin menambah monochrome pulse/wave di background span (dengan shape plihan) */
     padding: 20px;
         /* shape diamond */
@@ -241,6 +212,67 @@ RAINBOW STYLE (WAVE)
     100% { background-color: hsl(0, 0%, 100%); }
 }
 
+.rainb-spanbg-wave .rainbow-wave span { /* Opsi jika ingin menambah rainbow pulse/wave di background span (dengan shape plihan) */
+    padding: 20px;
+        /* shape diamond */
+    /* clip-path: polygon(50% 0%, 100% 50%, 50% 100%, 0% 50%); */
+        /* shape hexagon (tegak) */
+    /* clip-path: polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%); */
+        /* shape octagon */
+    /* clip-path: polygon(25% 0%, 75% 0%, 100% 25%, 100% 75%, 75% 100%, 25% 100%, 0% 75%, 0% 25%); */
+        /* shape emerald */
+    clip-path: polygon(15% 0%, 85% 0%, 100% 15%, 100% 85%, 85% 100%, 15% 100%, 0% 85%, 0% 15%);
+
+    animation:
+        wave-bounce 1.5s ease-in-out infinite,
+        rainbow-color 2s linear infinite,
+        rainb-spanbg-wave-color 3s linear infinite;
+        
+    animation-delay: calc(var(--i) * 0.08s), calc(var(--i) * 0.08s), calc(var(--i) * -0.08s); 
+}
+
+@keyframes rainb-spanbg-wave-color {
+    0%   { background-color: hsl(0, 100%, 50%); }
+    16%  { background-color: hsl(60, 100%, 50%); }
+    33%  { background-color: hsl(120, 100%, 50%); }
+    50%  { background-color: hsl(180, 100%, 50%); }
+    66%  { background-color: hsl(240, 100%, 50%); }
+    83%  { background-color: hsl(300, 100%, 50%); }
+    100% { background-color: hsl(360, 100%, 50%); }
+}
+
+.monoc-spanstroke-wave .rainbow-wave span { /* Opsi jika ingin pasang border span monochrome pulse/wave */
+    padding: 20px;
+        /* shape diamond */
+    /* clip-path: polygon(50% 0%, 100% 50%, 50% 100%, 0% 50%); */
+        /* shape hexagon (tegak) */
+    /* clip-path: polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%); */
+        /* shape octagon */
+    /* clip-path: polygon(25% 0%, 75% 0%, 100% 25%, 100% 75%, 75% 100%, 25% 100%, 0% 75%, 0% 25%); */
+        /* shape emerald */
+    clip-path: polygon(15% 0%, 85% 0%, 100% 15%, 100% 85%, 85% 100%, 15% 100%, 0% 85%, 0% 15%);
+
+    border-style: solid;
+    border-width: 4px 4px 4px 4px; /* Jangan lupa bisa ubah spesifik border yang mau diubah misal hilangin kanan aja */
+
+    animation:
+        wave-bounce 1.5s ease-in-out infinite,
+        rainbow-color 2s linear infinite,
+        monoc-spanstroke-wave-color 2.5s linear infinite;
+        
+    animation-delay: calc(var(--i) * 0.08s), calc(var(--i) * 0.08s), calc(var(--i) * -0.08s);
+}
+
+@keyframes monoc-spanstroke-wave-color {
+    0%   { border-color: hsl(0, 0%, 100%); }
+    16%  { border-color: hsl(0, 0%, 0%); }
+    33%  { border-color: hsl(0, 0%, 100%); }
+    50%  { border-color: hsl(0, 0%, 0%); }
+    66%  { border-color: hsl(0, 0%, 100%); }
+    83%  { border-color: hsl(0, 0%, 0%); }
+    100% { border-color: hsl(0, 0%, 100%); }
+}
+
 .rainb-spanstroke-wave .rainbow-wave span { /* Opsi jika ingin pasang border span rainbow pulse/wave */
     padding: 20px;
         /* shape diamond */
@@ -258,7 +290,7 @@ RAINBOW STYLE (WAVE)
     animation:
         wave-bounce 1.5s ease-in-out infinite,
         rainbow-color 2s linear infinite,
-        rainb-spanstroke-wave-color 3s linear infinite;
+        rainb-spanstroke-wave-color 2.5s linear infinite;
         
     animation-delay: calc(var(--i) * 0.08s), calc(var(--i) * 0.08s), calc(var(--i) * -0.08s);
 }
@@ -319,18 +351,6 @@ RAINBOW STYLE (WAVE)
     animation-delay: calc(var(--i) * -0.08s), calc(var(--i) * 0.08s), calc(var(--i) * 0.32s), calc(var(--i) * -0.08s); 
 }
 
-.small-margin-wave .rainbow-wave span { /* Opsi jika ingin space/margin diantara teks. buat baru sendiri jika ingin lebih spesifik */
-    margin: 0 5px;
-}
-
-.medium-margin-wave .rainbow-wave span { /* Jangan lupa pasang div dengan style opsi margin pada teks nya */
-    margin: 0 10px;
-}
-
-.large-margin-wave .rainbow-wave span { 
-    margin: 0 20px;
-}
-
 /* ========================================================
 MONOCHROME STYLE (WAVE)
 ======================================================== */
@@ -370,7 +390,7 @@ MONOCHROME STYLE (WAVE)
         monochrome-color 3s linear infinite,
         rainbs-stroke-wave-color 2.5s ease-in-out infinite;
 
-    animation-delay: calc(var(--i) * -0.08s), calc(var(--i) * 0.08s), calc(var(--i) * 0.08s);
+    animation-delay: calc(var(--i) * -0.08s), calc(var(--i) * 0.08s), calc(var(--i) * -0.08s);
 }
 
 @keyframes rainbs-stroke-wave-color {
@@ -386,6 +406,18 @@ MONOCHROME STYLE (WAVE)
 /* ========================================================
 MISC STYLE
 ======================================================== */
+.small-margin-wave span { /* Opsi jika ingin space/margin diantara teks (khusus wave). buat baru sendiri jika ingin lebih spesifik */
+    margin: 0 5px;
+}
+
+.medium-margin-wave span { /* Jangan lupa pasang div dengan style opsi margin pada teks nya */
+    margin: 0 10px;
+}
+
+.large-margin-wave span { 
+    margin: 0 20px;
+}
+
 .text-stroke {
     -webkit-text-stroke: 1px #ffffff;
     paint-order: stroke fill;
