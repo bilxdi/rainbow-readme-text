@@ -241,6 +241,25 @@ RAINBOW STYLE (WAVE)
     100% { background-color: hsl(360, 100%, 50%); }
 }
 
+.monoc-neon-wave .rainbow-wave span { /* Opsi jika ingin neon text monochrome wave */
+    animation:
+        wave-bounce 1.5s ease-in-out infinite,
+        rainbow-color 2s linear infinite,
+        monoc-neon-wave-color 4s ease-in-out infinite;
+    
+    animation-delay: calc(var(--i) * 0.08s), calc(var(--i) * 0.08s), calc(var(--i) * 0.16s); 
+}
+
+@keyframes monoc-neon-wave-color {
+    0%   { filter: drop-shadow(0px 0px 16px hsl(0, 0%, 100%)); }
+    16%  { filter: drop-shadow(0px 0px 16px hsl(0, 0%, 0%)); }
+    33%  { filter: drop-shadow(0px 0px 16px hsl(0, 0%, 100%)); }
+    50%  { filter: drop-shadow(0px 0px 16px hsl(0, 0%, 0%)); }
+    66%  { filter: drop-shadow(0px 0px 16px hsl(0, 0%, 100%)); }
+    83%  { filter: drop-shadow(0px 0px 16px hsl(0, 0%, 0%)); }
+    100% { filter: drop-shadow(0px 0px 16px hsl(0, 0%, 100%)); }
+}
+
 .monoc-spanstroke-wave .rainbow-wave span { /* Opsi jika ingin pasang border span monochrome pulse/wave */
     padding: 20px;
         /* shape diamond */
