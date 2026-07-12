@@ -401,7 +401,7 @@ RAINBOW STYLE (WAVE)
     clip-path: polygon(15% 0%, 85% 0%, 100% 15%, 100% 85%, 85% 100%, 15% 100%, 0% 85%, 0% 15%);
 
     border-style: solid;
-    border-width: 4px 4px 4px 4px; /* Jangan lupa bisa ubah spesifik border yang mau diubah misal hilangin kanan aja */
+    border-width: 4px 4px 4px 4px;
 
     animation:
         wave-bounce 1.5s ease-in-out infinite,
@@ -423,6 +423,43 @@ RAINBOW STYLE (WAVE)
         rainb-neon-wave-color 3s ease-in-out infinite;
     
     animation-delay: calc(var(--i) * 0.12s), calc(var(--i) * -0.08s), calc(var(--i) * 0.0s), calc(var(--i) * 0.08s); 
+}
+
+.monocstroke-monocspanstroke-rainbneon-wave .rainbow-wave span { /* Opsi jika ingin monostroke monospan rainbneon, neon diubah khusus untuk #EXALTED */
+    paint-order: stroke fill;
+    -webkit-text-stroke-width: 12px;
+
+    padding: 24px;
+        /* shape diamond */
+    /* clip-path: polygon(50% 0%, 100% 50%, 50% 100%, 0% 50%); */
+        /* shape hexagon (tegak) */
+    /* clip-path: polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%); */
+        /* shape octagon */
+    /* clip-path: polygon(25% 0%, 75% 0%, 100% 25%, 100% 75%, 75% 100%, 25% 100%, 0% 75%, 0% 25%); */
+        /* shape emerald */
+    clip-path: polygon(15% 0%, 85% 0%, 100% 15%, 100% 85%, 85% 100%, 15% 100%, 0% 85%, 0% 15%);
+
+    border-style: dotted;
+    border-width: 6px 6px 6px 6px;
+
+    animation:
+        wave-bounce 1.5s ease-in-out infinite,
+        rainbow-color 2.5s linear infinite,
+        monoc-stroke-wave-color 3.5s ease-in-out infinite,
+        monoc-spanstroke-wave-color 3s ease-in-out infinite,
+        rainb-neon-wave-color-exalted 3s linear infinite;
+        
+    animation-delay: calc(var(--i) * 0.16s), calc(var(--i) * -0.08s), calc(var(--i) * 0.16s), calc(var(--i) * -0.32s), calc(var(--i) * 0.08s);
+}
+
+@keyframes rainb-neon-wave-color-exalted { /* Contoh disini ubah khusus untuk "EXALTED" */
+    0%   { filter: drop-shadow(0px 0px 12px hsl(180, 100%, 50%)); }
+    16%  { filter: drop-shadow(0px 0px 12px hsl(240, 100%, 50%)); }
+    33%  { filter: drop-shadow(0px 0px 12px hsl(300, 100%, 50%)); }
+    50%  { filter: drop-shadow(0px 0px 12px hsl(360, 100%, 50%)); }
+    66%  { filter: drop-shadow(0px 0px 12px hsl(60, 100%, 50%)); }
+    83%  { filter: drop-shadow(0px 0px 12px hsl(120, 100%, 50%)); }
+    100% { filter: drop-shadow(0px 0px 12px hsl(180, 100%, 50%)); }
 }
 
 /* ========================================================
