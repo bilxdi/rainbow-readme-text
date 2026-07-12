@@ -271,11 +271,11 @@ RAINBOW STYLE (WAVE)
 
 @keyframes rainb-neon-wave-color { /* Ubah warna dan raidus sesuai kebutuhan */
     0%   { filter: drop-shadow(0px 0px 32px hsl(180, 100%, 50%)); }
-    16%  { filter: drop-shadow(0px 0px 24px hsl(240, 100%, 50%)); }
-    33%  { filter: drop-shadow(0px 0px 16px hsl(300, 100%, 50%)); }
-    50%  { filter: drop-shadow(0px 0px 8px hsl(360, 100%, 50%)); }
-    66%  { filter: drop-shadow(0px 0px 16px hsl(60, 100%, 50%)); }
-    83%  { filter: drop-shadow(0px 0px 24px hsl(120, 100%, 50%)); }
+    16%  { filter: drop-shadow(0px 0px 32px hsl(240, 100%, 50%)); }
+    33%  { filter: drop-shadow(0px 0px 32px hsl(300, 100%, 50%)); }
+    50%  { filter: drop-shadow(0px 0px 32px hsl(360, 100%, 50%)); }
+    66%  { filter: drop-shadow(0px 0px 32px hsl(60, 100%, 50%)); }
+    83%  { filter: drop-shadow(0px 0px 32px hsl(120, 100%, 50%)); }
     100% { filter: drop-shadow(0px 0px 32px hsl(180, 100%, 50%)); }
 }
 
@@ -410,6 +410,19 @@ RAINBOW STYLE (WAVE)
         monoc-neon-wave-color 3s ease-in-out infinite;
         
     animation-delay: calc(var(--i) * 0.08s), calc(var(--i) * 0.08s), calc(var(--i) * -0.08s), calc(var(--i) * 0.16s);
+}
+
+.monocstroke-rainbneon-wave .rainbow-wave span { /* Opsi jika ingin stroke monochrome dan neon text rainbow wave */
+    paint-order: stroke fill;
+    -webkit-text-stroke-width: 12px;
+    
+    animation:
+        wave-bounce 1.5s ease-in-out infinite,
+        rainbow-color 2s linear infinite,
+        monoc-stroke-wave-color 4s ease-in-out infinite,
+        rainb-neon-wave-color 3s ease-in-out infinite;
+    
+    animation-delay: calc(var(--i) * 0.12s), calc(var(--i) * -0.08s), calc(var(--i) * 0.0s), calc(var(--i) * 0.08s); 
 }
 
 /* ========================================================
