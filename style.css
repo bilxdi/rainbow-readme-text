@@ -311,7 +311,7 @@ RAINBOW STYLE (WAVE)
         rainbow-color 2s linear infinite,
         rainb-spanstroke-wave-color 2.5s linear infinite;
         
-    animation-delay: calc(var(--i) * 0.08s), calc(var(--i) * 0.08s), calc(var(--i) * -0.08s);
+    animation-delay: calc(var(--i) * -0.16s), calc(var(--i) * -0.08s), calc(var(--i) * 0.08s);
 }
 
 @keyframes rainb-spanstroke-wave-color {
@@ -340,8 +340,8 @@ RAINBOW STYLE (WAVE)
 
     animation:
         wave-bounce 1.5s ease-in-out infinite,
-        rainbow-color 2s linear infinite,
-        monoc-spanstroke-wave-color 2.5s linear infinite,
+        rainbow-color 2.5s linear infinite,
+        monoc-spanstroke-wave-color 3s linear infinite,
         monoc-neon-wave-color 3s ease-in-out infinite;
         
     animation-delay: calc(var(--i) * 0.08s), calc(var(--i) * 0.08s), calc(var(--i) * -0.08s), calc(var(--i) * 0.16s);
@@ -367,7 +367,7 @@ RAINBOW STYLE (WAVE)
         rainb-spanbg-wave-color 2.5s linear infinite,
         monoc-stroke-wave-color 5s ease-in-out infinite;
         
-    animation-delay: calc(var(--i) * 0.08s), calc(var(--i) * 0.08s), calc(var(--i) * -0.08s), calc(var(--i) * 0.0s); 
+    animation-delay: calc(var(--i) * 0.08s), calc(var(--i) * -0.08s), calc(var(--i) * 0.08s), calc(var(--i) * 0.0s); 
 }
 
 .rainbstroke-monocspanbg-wave .rainbow-wave span { /* Opsi jika ingin menambah monochrome bg pulse/wave di background span (dengan shape plihan) serta stroke rainb bersamaan */
