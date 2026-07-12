@@ -260,10 +260,7 @@ RAINBOW STYLE (WAVE)
     100% { filter: drop-shadow(0px 0px 16px hsl(0, 0%, 100%)); }
 }
 
-.rainb-neon-wave .rainbow-wave span { /* Opsi jika ingin neon text monochrome wave */
-    paint-order: stroke fill;
-    -webkit-text-stroke: 12px #ffffff;
-
+.rainb-neon-wave .rainbow-wave span { /* Opsi jika ingin neon text rainbow wave */
     animation:
         wave-bounce 1.5s ease-in-out infinite,
         rainbow-color 2s linear infinite,
@@ -272,7 +269,7 @@ RAINBOW STYLE (WAVE)
     animation-delay: calc(var(--i) * 0.12s), calc(var(--i) * -0.08s), calc(var(--i) * 0.08s); 
 }
 
-@keyframes rainb-neon-wave-color {
+@keyframes rainb-neon-wave-color { /* Ubah warna dan raidus sesuai kebutuhan */
     0%   { filter: drop-shadow(0px 0px 32px hsl(180, 100%, 50%)); }
     16%  { filter: drop-shadow(0px 0px 24px hsl(240, 100%, 50%)); }
     33%  { filter: drop-shadow(0px 0px 16px hsl(300, 100%, 50%)); }
@@ -346,29 +343,6 @@ RAINBOW STYLE (WAVE)
     100% { border-color: hsl(360, 100%, 50%); }
 }
 
-.monocspanstroke-monocneon-wave .rainbow-wave span { /* Opsi jika ingin stroke monochrome span dan neon text monochrome wave */
-    padding: 15px;
-        /* shape diamond */
-    /* clip-path: polygon(50% 0%, 100% 50%, 50% 100%, 0% 50%); */
-        /* shape hexagon (tegak) */
-    /* clip-path: polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%); */
-        /* shape octagon */
-    /* clip-path: polygon(25% 0%, 75% 0%, 100% 25%, 100% 75%, 75% 100%, 25% 100%, 0% 75%, 0% 25%); */
-        /* shape emerald */
-    clip-path: polygon(15% 0%, 85% 0%, 100% 15%, 100% 85%, 85% 100%, 15% 100%, 0% 85%, 0% 15%);
-
-    border-style: solid;
-    border-width: 4px 4px 4px 4px; /* Jangan lupa bisa ubah spesifik border yang mau diubah misal hilangin kanan aja */
-
-    animation:
-        wave-bounce 1.5s ease-in-out infinite,
-        rainbow-color 2.5s linear infinite,
-        monoc-spanstroke-wave-color 3s linear infinite,
-        monoc-neon-wave-color 3s ease-in-out infinite;
-        
-    animation-delay: calc(var(--i) * 0.08s), calc(var(--i) * 0.08s), calc(var(--i) * -0.08s), calc(var(--i) * 0.16s);
-}
-
 .monocstroke-rainbspanbg-wave .rainbow-wave span { /* Opsi jika ingin menambah rainbow wave di background span (dengan shape plihan) serta stroke bersamaan */
     padding: 15px;
         /* shape diamond */
@@ -413,6 +387,29 @@ RAINBOW STYLE (WAVE)
         rainb-stroke-wave-color 2.5s ease-in-out infinite;
         
     animation-delay: calc(var(--i) * -0.08s), calc(var(--i) * 0.08s), calc(var(--i) * 0.32s), calc(var(--i) * -0.08s); 
+}
+
+.monocspanstroke-monocneon-wave .rainbow-wave span { /* Opsi jika ingin stroke monochrome span dan neon text monochrome wave */
+    padding: 15px;
+        /* shape diamond */
+    /* clip-path: polygon(50% 0%, 100% 50%, 50% 100%, 0% 50%); */
+        /* shape hexagon (tegak) */
+    /* clip-path: polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%); */
+        /* shape octagon */
+    /* clip-path: polygon(25% 0%, 75% 0%, 100% 25%, 100% 75%, 75% 100%, 25% 100%, 0% 75%, 0% 25%); */
+        /* shape emerald */
+    clip-path: polygon(15% 0%, 85% 0%, 100% 15%, 100% 85%, 85% 100%, 15% 100%, 0% 85%, 0% 15%);
+
+    border-style: solid;
+    border-width: 4px 4px 4px 4px; /* Jangan lupa bisa ubah spesifik border yang mau diubah misal hilangin kanan aja */
+
+    animation:
+        wave-bounce 1.5s ease-in-out infinite,
+        rainbow-color 2.5s linear infinite,
+        monoc-spanstroke-wave-color 3s linear infinite,
+        monoc-neon-wave-color 3s ease-in-out infinite;
+        
+    animation-delay: calc(var(--i) * 0.08s), calc(var(--i) * 0.08s), calc(var(--i) * -0.08s), calc(var(--i) * 0.16s);
 }
 
 /* ========================================================
