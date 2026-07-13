@@ -271,11 +271,11 @@ RAINBOW STYLE (WAVE)
 
 @keyframes rainb-neon-wave-color { /* Ubah warna dan raidus sesuai kebutuhan */
     0%   { filter: drop-shadow(0px 0px 32px hsl(180, 100%, 50%)); }
-    16%  { filter: drop-shadow(0px 0px 32px hsl(240, 100%, 50%)); }
-    33%  { filter: drop-shadow(0px 0px 32px hsl(300, 100%, 50%)); }
-    50%  { filter: drop-shadow(0px 0px 32px hsl(360, 100%, 50%)); }
-    66%  { filter: drop-shadow(0px 0px 32px hsl(60, 100%, 50%)); }
-    83%  { filter: drop-shadow(0px 0px 32px hsl(120, 100%, 50%)); }
+    16%  { filter: drop-shadow(0px 0px 24px hsl(240, 100%, 50%)); }
+    33%  { filter: drop-shadow(0px 0px 16px hsl(300, 100%, 50%)); }
+    50%  { filter: drop-shadow(0px 0px 8px hsl(360, 100%, 50%)); }
+    66%  { filter: drop-shadow(0px 0px 16px hsl(60, 100%, 50%)); }
+    83%  { filter: drop-shadow(0px 0px 24px hsl(120, 100%, 50%)); }
     100% { filter: drop-shadow(0px 0px 32px hsl(180, 100%, 50%)); }
 }
 
@@ -323,7 +323,7 @@ RAINBOW STYLE (WAVE)
     clip-path: polygon(15% 0%, 85% 0%, 100% 15%, 100% 85%, 85% 100%, 15% 100%, 0% 85%, 0% 15%);
 
     border-style: solid;
-    border-width: 4px 4px 4px 4px; /* Jangan lupa bisa ubah spesifik border yang mau diubah misal hilangin kanan aja */
+    border-width: 4px 4px 4px 4px;
 
     animation:
         wave-bounce 1.5s ease-in-out infinite,
@@ -343,7 +343,7 @@ RAINBOW STYLE (WAVE)
     100% { border-color: hsl(360, 100%, 50%); }
 }
 
-.monocstroke-rainbspanbg-wave .rainbow-wave span { /* Opsi jika ingin menambah rainbow wave di background span (dengan shape plihan) serta stroke bersamaan */
+.monocstroke-rainbspanbg-wave .rainbow-wave span { /* Opsi jika ingin monostroke dan rainbspan dan rainbow text wave #SUBLIME */
     padding: 15px;
         /* shape diamond */
     /* clip-path: polygon(50% 0%, 100% 50%, 50% 100%, 0% 50%); */
@@ -366,7 +366,7 @@ RAINBOW STYLE (WAVE)
     animation-delay: calc(var(--i) * 0.08s), calc(var(--i) * -0.08s), calc(var(--i) * 0.08s), calc(var(--i) * 0.0s); 
 }
 
-.rainbstroke-monocspanbg-wave .rainbow-wave span { /* Opsi jika ingin menambah monochrome bg pulse/wave di background span (dengan shape plihan) serta stroke rainb bersamaan */
+.rainbstroke-monocspanbg-wave .rainbow-wave span { /* Opsi jika ingin rainbstroke dan monospan dan rainbow wave text #PERFECTION */
     padding: 12px;
         /* shape diamond */
     /* clip-path: polygon(50% 0%, 100% 50%, 50% 100%, 0% 50%); */
@@ -389,7 +389,7 @@ RAINBOW STYLE (WAVE)
     animation-delay: calc(var(--i) * -0.08s), calc(var(--i) * 0.08s), calc(var(--i) * 0.32s), calc(var(--i) * -0.08s); 
 }
 
-.monocspanstroke-monocneon-wave .rainbow-wave span { /* Opsi jika ingin stroke monochrome span dan neon text monochrome wave */
+.monocspanstroke-monocneon-wave .rainbow-wave span { /* Opsi jika ingin span stroke mono dan neon mono dan rainbow wave #FAULTLESS */
     padding: 15px;
         /* shape diamond */
     /* clip-path: polygon(50% 0%, 100% 50%, 50% 100%, 0% 50%); */
@@ -412,7 +412,7 @@ RAINBOW STYLE (WAVE)
     animation-delay: calc(var(--i) * 0.08s), calc(var(--i) * 0.08s), calc(var(--i) * -0.08s), calc(var(--i) * 0.16s);
 }
 
-.monocstroke-rainbneon-wave .rainbow-wave span { /* Opsi jika ingin stroke monochrome dan neon text rainbow wave */
+.monocstroke-rainbneon-wave .rainbow-wave span { /* Opsi jika ingin stroke monochrome dan neon rainbow dan text rainbow wave #MAGNIFICENT */
     paint-order: stroke fill;
     -webkit-text-stroke-width: 12px;
     
@@ -452,7 +452,7 @@ RAINBOW STYLE (WAVE)
     animation-delay: calc(var(--i) * 0.16s), calc(var(--i) * -0.08s), calc(var(--i) * 0.16s), calc(var(--i) * -0.32s), calc(var(--i) * 0.08s);
 }
 
-@keyframes rainb-neon-wave-color-exalted { /* Contoh disini ubah khusus untuk "EXALTED" */
+@keyframes rainb-neon-wave-color-exalted { /* Contoh disini ubah neon khusus untuk kasus ini */
     0%   { filter: drop-shadow(0px 0px 12px hsl(180, 100%, 50%)); }
     16%  { filter: drop-shadow(0px 0px 12px hsl(240, 100%, 50%)); }
     33%  { filter: drop-shadow(0px 0px 12px hsl(300, 100%, 50%)); }
@@ -465,7 +465,7 @@ RAINBOW STYLE (WAVE)
 /* ========================================================
 MONOCHROME STYLE (WAVE)
 ======================================================== */
-.monochrome-wave {
+.monochrome-wave { /* Dasar dari monochrome wave */
     font-size: 8rem;
     font-weight: bold;
     display: flex;
@@ -492,7 +492,7 @@ MONOCHROME STYLE (WAVE)
     100% { color: hsl(0, 0%, 100%); }
 }
 
-.rainbs-stroke-wave .monochrome-wave span { /* Styling untuk masing-masing huruf */
+.rainbs-stroke-wave .monochrome-wave span { /* Opsi jika ingin stroke rainbow dan text monochrome */
     paint-order: stroke fill;
     -webkit-text-stroke-width: 12px;
 
@@ -529,16 +529,16 @@ MISC STYLE
     margin: 0 20px;
 }
 
-.text-stroke {
+.text-stroke { /* Just stroke */
     -webkit-text-stroke: 1px #ffffff;
     paint-order: stroke fill;
 }
 
-.monoc-stroke-default { /* Opsi untuk pulsing monochrome stroke default */
+.monoc-stroke-default { /* Opsi untuk pulsing monochrome stroke default (untuk cycling belum bisa) */
     -webkit-text-stroke-width: 2px;
     paint-order: stroke fill;
 
-    animation: 
+    animation:
         monoc-stroke-default-color 4s ease-in-out infinite;
 }
 
@@ -552,7 +552,7 @@ MISC STYLE
     100% { -webkit-text-stroke-color: hsl(0, 0%, 100%); }
 }
 
-.rainb-stroke-default { /* Opsi untuk pulsing rainbow stroke default */
+.rainb-stroke-default { /* Opsi untuk pulsing rainbow stroke default (untuk cycling belum bisa) */
     -webkit-text-stroke-width: 1px;
     paint-order: stroke fill;
     
