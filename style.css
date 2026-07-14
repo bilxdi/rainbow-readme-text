@@ -425,7 +425,7 @@ RAINBOW STYLE (WAVE)
     animation-delay: calc(var(--i) * 0.12s), calc(var(--i) * -0.08s), calc(var(--i) * 0.0s), calc(var(--i) * 0.08s); 
 }
 
-.monocstroke-rainbspanbg-monocspanstroke-wave .rainbow-wave span { /* Opsi jika ingin  #SUBLIME */
+.monocstroke-rainbspanbg-monocspanstroke-wave .rainbow-wave span { /* Opsi jika ingin monostroke rainbspan monospanstroke #SUPERB */
     paint-order: stroke fill;
     -webkit-text-stroke-width: 16px;
 
@@ -449,7 +449,7 @@ RAINBOW STYLE (WAVE)
         rainb-spanbg-wave-color 2.5s linear infinite,
         monoc-spanstroke-wave-color 3s ease-in-out infinite;
         
-    animation-delay: calc(var(--i) * -0.08s), calc(var(--i) * 0.08s), calc(var(--i) * -0.0s), calc(var(--i) * -0.08s), calc(var(--i) * 0.0s); 
+    animation-delay: calc(var(--i) * -0.08s), calc(var(--i) * 0.12s), calc(var(--i) * -0.0s), calc(var(--i) * -0.12s), calc(var(--i) * 0.0s); 
 }
 
 .monocstroke-monocspanstroke-rainbneon-wave .rainbow-wave span { /* Opsi jika ingin monostroke monospan rainbneon, neon diubah khusus untuk #EXALTED */
