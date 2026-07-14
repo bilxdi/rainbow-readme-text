@@ -101,7 +101,7 @@ RAINBOW STYLE (DEFAULT)
 /* ========================================================
 RAINBOW STYLE (WAVE)
 ======================================================== */
-.rainbow-wave { /* Pastikan pembungkusnya menggunakan flex agar huruf sejajar rapi */
+.rainbow-wave { /* Pastikan pembungkusnya menggunakan flex agar huruf sejajar rapi #ABSOLUTE */
     font-size: 8rem;
     font-weight: bold;
     display: flex;
@@ -137,7 +137,7 @@ RAINBOW STYLE (WAVE)
     100% { color: hsl(360, 100%, 50%); }  /* Kembali ke Merah */
 }
 
-.monoc-stroke-wave .rainbow-wave span { /* Opsi jika ingin stroke cycling warna mono khusus wave */
+.monoc-stroke-wave .rainbow-wave span { /* Opsi jika ingin stroke cycling warna mono khusus wave #FLAWLESS */
     paint-order: stroke fill;
     -webkit-text-stroke-width: 12px;
     
@@ -311,7 +311,7 @@ RAINBOW STYLE (WAVE)
     100% { border-color: hsl(0, 0%, 100%); }
 }
 
-.rainb-spanstroke-wave .rainbow-wave span { /* Opsi jika ingin pasang border span rainbow pulse/wave */
+.rainb-spanstroke-wave .rainbow-wave span { /* Opsi jika ingin pasang border span rainbow pulse/wave #IMPECCABLE */
     padding: 20px;
         /* shape diamond */
     /* clip-path: polygon(50% 0%, 100% 50%, 50% 100%, 0% 50%); */
@@ -539,7 +539,7 @@ MONOCHROME STYLE (WAVE)
     100% { color: hsl(0, 0%, 100%); }
 }
 
-.rainbs-stroke-wave .monochrome-wave span { /* Opsi jika ingin stroke rainbow dan text monochrome */
+.rainbs-stroke-wave .monochrome-wave span { /* Opsi jika ingin stroke rainbow dan text monochrome #SUPREME */
     paint-order: stroke fill;
     -webkit-text-stroke-width: 12px;
 
