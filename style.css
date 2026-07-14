@@ -445,11 +445,31 @@ RAINBOW STYLE (WAVE)
     animation:
         wave-bounce 1.4s ease-in-out infinite,
         rainbow-color 2s linear infinite,
-        monoc-stroke-wave-color 5s ease-in-out infinite,
+        monoc-stroke-wave-color-superb 5s ease-in-out infinite,
         rainb-spanbg-wave-color 2.5s linear infinite,
-        monoc-spanstroke-wave-color 3s ease-in-out infinite;
+        monoc-spanstroke-wave-color-superb 3s ease-in-out infinite;
         
     animation-delay: calc(var(--i) * -0.08s), calc(var(--i) * 0.12s), calc(var(--i) * -0.0s), calc(var(--i) * -0.12s), calc(var(--i) * 0.0s); 
+}
+
+@keyframes monoc-stroke-wave-color-superb {
+    0%   { -webkit-text-stroke-color: hsl(0, 0%, 100%); }
+    16%  { -webkit-text-stroke-color: hsl(0, 0%, 100%, 0.3); }
+    33%  { -webkit-text-stroke-color: hsl(0, 0%, 100%); }
+    50%  { -webkit-text-stroke-color: hsl(0, 0%, 100%, 0.3); }
+    66%  { -webkit-text-stroke-color: hsl(0, 0%, 100%); }
+    83%  { -webkit-text-stroke-color: hsl(0, 0%, 100%, 0.3); }
+    100% { -webkit-text-stroke-color: hsl(0, 0%, 100%); }
+}
+
+@keyframes monoc-spanstroke-wave-color-superb {
+    0%   { border-color: hsl(0, 0%, 100%); }
+    16%  { border-color: hsl(0, 0%, 100%, 0.3); }
+    33%  { border-color: hsl(0, 0%, 100%); }
+    50%  { border-color: hsl(0, 0%, 100%, 0.3); }
+    66%  { border-color: hsl(0, 0%, 100%); }
+    83%  { border-color: hsl(0, 0%, 100%, 0.3); }
+    100% { border-color: hsl(0, 0%, 100%); }
 }
 
 .monocstroke-monocspanstroke-rainbneon-wave .rainbow-wave span { /* Opsi jika ingin monostroke monospan rainbneon, neon diubah khusus untuk #EXALTED */
